@@ -5,7 +5,7 @@
     "name": "KOI LAND",
     "description": "Minecraft 1.20.1 (Fabric v0.17.2)",
     "icon": "https://github.com/qdakim/KOI_LAND_distro/raw/main/server-icon.png",
-    "address": "121.141.117.141",
+    "address": "www.koiland.p-e.kr",
     "discord": {
       "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
       "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -20,7 +20,7 @@
   "untrackedFiles": [
     {
       "appliesTo": ["files"],
-      "patterns": ["options.txt", "shaderpacks/**.txt"]
+      "patterns": ["options.txt", "shaderpacks/**.txt", "config/iris.properties"]
     }
   ]
 }

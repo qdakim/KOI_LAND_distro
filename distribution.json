@@ -13,7 +13,7 @@
       "description": "Minecraft 1.20.1 (Fabric v0.17.2)",
       "icon": "https://github.com/qdakim/KOI_LAND_distro/raw/main/server-icon.png",
       "version": "1.0.0",
-      "address": "121.141.117.141",
+      "address": "www.koiland.p-e.kr",
       "minecraftVersion": "1.20.1",
       "discord": {
         "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -163,6 +163,37 @@
             "size": 971552,
             "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/fabricmods/required/sodium-fabric-0.5.13+mc1.20.1.jar",
             "MD5": "76e0349865f91f315aae087a6e88a84a"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 268,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/config/iris.properties",
+            "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 84,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/options.txt",
+            "path": "options.txt"
+          }
+        },
+        {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 154,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/servers.dat",
+            "MD5": "29e588ec5fd9147d376e796352e8cdf2",
+            "path": "servers.dat"
           }
         },
         {
