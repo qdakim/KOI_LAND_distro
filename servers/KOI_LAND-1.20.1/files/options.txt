@@ -1,5 +1,12 @@
 version:3465
+resourcePacks:["vanilla","fabric","file/crops-3d.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/VISIBLE ORES PLUS v1.13.0.zip","file/Stay_True_1.20.zip","file/Immersive_Interfaces.zip"]
+incompatibleResourcePacks:["file/crops-3d.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/VISIBLE ORES PLUS v1.13.0.zip"]
 lang:ko_kr
 narrator:0
 tutorialStep:none
 skipMultiplayerWarning:true
+allowServerListing:true
+onboardAccessibility:true
+key_key.chat:key.keyboard.enter
+soundCategory_master:0.5
+soundCategory_music:0.0

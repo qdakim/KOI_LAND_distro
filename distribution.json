@@ -180,9 +180,64 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 84,
+            "size": 543,
             "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/options.txt",
             "path": "options.txt"
+          }
+        },
+        {
+          "id": "crops-3d.zip",
+          "name": "crops-3d.zip",
+          "type": "File",
+          "artifact": {
+            "size": 483678,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/resourcepacks/crops-3d.zip",
+            "MD5": "f8c36ab8ace5437e40757df44860bd3e",
+            "path": "resourcepacks/crops-3d.zip"
+          }
+        },
+        {
+          "id": "Immersive_Interfaces.zip",
+          "name": "Immersive_Interfaces.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1195419,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/resourcepacks/Immersive_Interfaces.zip",
+            "MD5": "99cc6588027bd10150073c3fde01d89a",
+            "path": "resourcepacks/Immersive_Interfaces.zip"
+          }
+        },
+        {
+          "id": "MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+          "name": "MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 726042,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+            "MD5": "ad4edea85a9faeb913958ff4c1e497d9",
+            "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip"
+          }
+        },
+        {
+          "id": "Stay_True_1.20.zip",
+          "name": "Stay_True_1.20.zip",
+          "type": "File",
+          "artifact": {
+            "size": 2139266,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/resourcepacks/Stay_True_1.20.zip",
+            "MD5": "2d0227cf97a1adfd638bd5a1415c150e",
+            "path": "resourcepacks/Stay_True_1.20.zip"
+          }
+        },
+        {
+          "id": "VISIBLE ORES PLUS v1.13.0.zip",
+          "name": "VISIBLE ORES PLUS v1.13.0.zip",
+          "type": "File",
+          "artifact": {
+            "size": 800388,
+            "url": "https://raw.githubusercontent.com/qdakim/KOI_LAND_distro/refs/heads/main/servers/KOI_LAND-1.20.1/files/resourcepacks/VISIBLE%20ORES%20PLUS%20v1.13.0.zip",
+            "MD5": "09534fd462a8bd94715cdb1d39cda141",
+            "path": "resourcepacks/VISIBLE ORES PLUS v1.13.0.zip"
           }
         },
         {
